@@ -139277,7 +139277,6 @@ DOMAIN-SUFFIX,statbest.in
 DOMAIN-SUFFIX,statcamp.net
 DOMAIN-SUFFIX,statclick.nate.com
 DOMAIN-SUFFIX,statcollector.sidearmsports.com
-DOMAIN-SUFFIX,statcounter.com
 DOMAIN-SUFFIX,statcounter.va-endpoint.com
 DOMAIN-SUFFIX,statcounterfree.com
 DOMAIN-SUFFIX,statcounters.info

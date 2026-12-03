@@ -11325,6 +11325,7 @@ DOMAIN-SUFFIX,aliyuncdn.com
 DOMAIN-SUFFIX,aliyuncdn.net
 DOMAIN-SUFFIX,aliyunceng.com
 DOMAIN-SUFFIX,aliyuncname.xyz
+DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,aliyuncsslb.com
 DOMAIN-SUFFIX,aliyuncsslbintl.com
 DOMAIN-SUFFIX,aliyunddos0002.com
@@ -50566,9 +50567,9 @@ DOMAIN-SUFFIX,ipgoal.com
 DOMAIN-SUFFIX,ipguishu.com
 DOMAIN-SUFFIX,iphonediule.com
 DOMAIN-SUFFIX,ipin.com
+DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ipingyao.com
 DOMAIN-SUFFIX,ipip.net
-DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ipjingling.com
 DOMAIN-SUFFIX,ipjisuanqi.com
 DOMAIN-SUFFIX,ipktv.com
